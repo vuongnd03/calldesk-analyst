@@ -1,0 +1,15 @@
+com\example\model\core\CallSessionState.class
+com\example\model\ingestion\adapter\AudioQueue$AudioTask.class
+com\example\model\ingestion\adapter\ExceptionAdapter.class
+com\example\model\ingestion\adapter\FileAdapter.class
+com\example\model\audio\exportpreview\preview.class
+com\example\model\core\CallSession.class
+com\example\model\ingestion\adapter\AudioQueue.class
+com\example\model\audio\fillteraudio\base\AudioFilterr.class
+com\example\model\audio\fillteraudio\NoiseReduction\NoiseReductionFilter.class
+com\example\model\audio\fillteraudio\Normalize\NormalizeFilter.class
+com\example\model\ingestion\adapter\IngestionServiceThreadpool.class
+com\example\model\ingestion\scanfile\FileAudioSource.class
+com\example\model\audio\convertwav\FFmpegHelper.class
+com\example\model\ingestion\AudioSource.class
+com\example\model\ingestion\validate\FileValidator.class
